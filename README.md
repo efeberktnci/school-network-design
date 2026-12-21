@@ -25,20 +25,27 @@ Each area has its own subnet, switch and router. The four routers connect to a c
 
 The report shows `ipconfig`, `ping` between the classrooms, the laboratory and the server, and `show ip route` on the central router.
 
-## Known issues
+## Corrections after submission
 
-The Packet Tracer file is kept as it was submitted. It has three mistakes:
+The submitted file has three mistakes. They are changed in `school-network-corrected.pkt`:
 
-- The server's network and the Principal's Office both use 192.168.69.192/26, so the central router cannot route to the office. Splitting the range into two /27 subnets solves it.
-- Both ends of the link to the Principal's Office have the address 192.168.75.2. The central router should use 192.168.75.1, as in the diagram.
-- DNS is part of the design and the DHCP pools point to it, but the service is switched off in the saved file.
+| Mistake in the submitted file | Change |
+|---|---|
+| The server's network and the Principal's Office both use 192.168.69.192/26 | Split into two /27 subnets: 192.168.69.192/27 for the office, 192.168.69.224/27 for the server |
+| Both ends of the link to the Principal's Office have the address 192.168.75.2 | The central router uses 192.168.75.1, as in the diagram |
+| The DNS service is switched off | Switched on, with a record for `school.local` |
+
+The addressing table under Design, the report and its test screenshots describe the submitted version. The corrected file has not been retested yet.
 
 ## Files
 
 | File | What it is |
 |---|---|
 | [Report](report/network-design-report.pdf) | Addressing plan, router configuration, tests and conclusions |
-| [Packet Tracer file](packet-tracer/school-network.pkt) | The network itself. Needs Packet Tracer 9.0 or newer |
+| [Corrected Packet Tracer file](packet-tracer/school-network-corrected.pkt) | The network with the three corrections |
+| [Submitted Packet Tracer file](packet-tracer/school-network.pkt) | The network as I handed it in |
+
+The `.pkt` files need Packet Tracer 9.0 or newer.
 
 ---
 
