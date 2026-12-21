@@ -2,7 +2,7 @@
 
 Final project for my Network Technologies course: a school network split into four subnets, built and tested in Cisco Packet Tracer.
 
-![Network diagram: four routers around a central router and server](assets/network-diagram.png)
+![Network diagram: four routers around a central router and server](assets/network-diagram.jpg)
 
 ## Design
 
@@ -35,7 +35,7 @@ The submitted file has three mistakes. They are changed in `school-network-corre
 | Both ends of the link to the Principal's Office have the address 192.168.75.2 | The central router uses 192.168.75.1, as in the diagram |
 | The DNS service is switched off | Switched on, with a record for `school.local` |
 
-The addressing table under Design, the report and its test screenshots describe the submitted version.
+The diagram above shows the corrected network, with the central router's G0/0 label fixed as well (192.168.69.253). The addressing table under Design, the report and its test screenshots describe the submitted version.
 
 ### Test of the corrected file
 
