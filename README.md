@@ -35,7 +35,19 @@ The submitted file has three mistakes. They are changed in `school-network-corre
 | Both ends of the link to the Principal's Office have the address 192.168.75.2 | The central router uses 192.168.75.1, as in the diagram |
 | The DNS service is switched off | Switched on, with a record for `school.local` |
 
-The addressing table under Design, the report and its test screenshots describe the submitted version. The corrected file has not been retested yet.
+The addressing table under Design, the report and its test screenshots describe the submitted version.
+
+### Test of the corrected file
+
+Run in Packet Tracer 9.0.1:
+
+- PC31 in the Principal's Office gets 192.168.69.194/27 from the DHCP server.
+- From PC31, `ping` reaches the server, `school.local` and the Classroom 1 router with 0% loss.
+- PC1 in Classroom 1 gets its address by DHCP, reaches PC31 and opens `http://school.local`.
+
+![Address and ping results on PC31](assets/test-principal-office.jpg)
+
+![PC1 opening school.local in the browser](assets/test-web-page.jpg)
 
 ## Files
 
