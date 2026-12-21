@@ -53,7 +53,7 @@ Run in Packet Tracer 9.0.1:
 
 | File | What it is |
 |---|---|
-| [Report](report/network-design-report.pdf) | Addressing plan, router configuration, tests and conclusions |
+| [Report](https://efeberktnci.github.io/school-network-design/report/network-design-report.pdf) | Addressing plan, router configuration, tests and conclusions |
 | [Corrected Packet Tracer file](packet-tracer/school-network-corrected.pkt) | The network with the three corrections |
 | [Submitted Packet Tracer file](packet-tracer/school-network.pkt) | The network as I handed it in |
 
